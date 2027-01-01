@@ -53,7 +53,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 @media(max-width:480px){.hcs{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>html{scroll-behavior:smooth}img,video{max-width:100%}</style>
-<style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2{--pw:clamp(170px,calc((100svh - 440px) / 2.2),290px)}@media(max-height:820px) and (min-width:601px){#hero{padding-top:36px!important}#hero .hwrap{margin-top:30px!important}}.hero2 .hp{width:var(--pw)}.hero2 .hb{width:calc(var(--pw) * .85);flex:none;margin-bottom:calc(var(--pw) * .083)}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:190px}.hero2 .hb{width:158px;margin-bottom:12px}}</style>
+<style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2{--pw:clamp(170px,calc((100svh - 440px) / 2.2),290px)}@media(max-height:820px) and (min-width:601px){#hero{padding-top:36px!important}#hero .hwrap{margin-top:30px!important}}.hero2 .hp{width:var(--pw)}.hero2 .hb{width:calc(var(--pw) * .85);flex:none;margin-bottom:calc(var(--pw) * .083)}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:148px}.hero2 .hb{width:124px;margin-bottom:9px}#hero{padding-top:14px!important}#hero .hwrap{margin-top:18px!important}.hpill{margin-top:14px!important}}</style>
 </head>
 <body>
 <div style="font-family: -apple-system, 'SF Pro Display', Inter, system-ui, sans-serif; color: #1d1d1f; -webkit-font-smoothing: antialiased">
@@ -69,7 +69,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 <div class="hero2"><div class="ip hp"><div class="scr"><div class="sb" style="height: 40px"><span>9:41</span><i class="isl" style="width: 93px; height: 27px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-controls.webp" alt="Frosty app, Controls: the dial at 21 degrees, heating"></div></div><img class="hb" src="assets/board-hero.webp" alt="The Frosty board with its white module, next to the phone"></div>
 </div>
 </div>
-<div style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><span style="border: 1px solid #0071e3; color: #0066cc; border-radius: 980px; padding: 7px 16px; font-size: 14px; font-weight: 600">Works with MRCOOL<sup class="tm">™</sup> DIY 5th gen</span><span style="border: 1px dashed #d2d2d7; color: #6e6e73; border-radius: 980px; padding: 7px 16px; font-size: 14px">LG<sup class="tm">™</sup>: coming soon</span></div>
+<div class="hpill" style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><span style="border: 1px solid #0071e3; color: #0066cc; border-radius: 980px; padding: 7px 16px; font-size: 14px; font-weight: 600">Works with MRCOOL<sup class="tm">™</sup> DIY 5th gen</span><span style="border: 1px dashed #d2d2d7; color: #6e6e73; border-radius: 980px; padding: 7px 16px; font-size: 14px">LG<sup class="tm">™</sup>: coming soon</span></div>
 </section>
 
 <section id="does" style="padding: 48px 0 40px; background: #f5f5f7; text-align: center">
@@ -140,7 +140,7 @@ L.forEach((l,i)=>{l.style.setProperty('--d',D+'ms');l.addEventListener('click',(
 const so=new IntersectionObserver(es=>{for(const e of es){const v=e.isIntersecting;if(v&&!seen){seen=true;go(0)}else if(!v&&seen){seen=false;clearTimeout(t)}}},{threshold:.2});so.observe(document.getElementById('get'));go(0)}</script>
 <script>{const S=[...document.querySelectorAll('.ss-step')],I=[...document.querySelectorAll('.ss-shots img')],D=[...document.querySelectorAll('.ss-dots i')];let cur=-1,raf=0;
 const BT=document.querySelector('.ss-bl.t'),BB=document.querySelector('.ss-bl.b');let st=0;const set=i=>{if(i===cur)return;cur=i;clearTimeout(st);BT.classList.remove('on');BB.classList.remove('on');st=setTimeout(()=>{const m=I[i];if(!m.dataset.t)return;const z=+getComputedStyle(m).getPropertyValue('--z')||1,c=(+m.dataset.t + +m.dataset.b)/2,zt=matchMedia('(prefers-reduced-motion: reduce)').matches?1:z;BT.style.height=Math.max(0,c-(c-m.dataset.t)*zt)+'%';BB.style.height=Math.max(0,100-(c+(m.dataset.b-c)*zt))+'%';BT.classList.add('on');BB.classList.add('on')},matchMedia('(prefers-reduced-motion: reduce)').matches?0:450);S.forEach((e,j)=>e.classList.toggle('on',j===i));I.forEach((e,j)=>e.classList.toggle('on',j===i));D.forEach((e,j)=>e.classList.toggle('on',j===i))};
-const pick=()=>{raf=0;const line=innerHeight*(innerWidth<=760?.72:.5);let best=0,bd=1e9;S.forEach((e,j)=>{const r=e.getBoundingClientRect();const d=line<r.top?r.top-line:line>r.bottom?line-r.bottom:0;if(d<bd){bd=d;best=j}});set(best)};
+const pick=()=>{raf=0;const line=innerHeight*(innerWidth<=760?.7:.4);let best=0,bd=1e9;S.forEach((e,j)=>{const r=e.getBoundingClientRect();const d=line<r.top?r.top-line:line>r.bottom?line-r.bottom:0;if(d<bd){bd=d;best=j}});set(best)};
 addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(pick)},{passive:true});addEventListener('resize',pick);pick()}</script>
 </body>
 </html>
