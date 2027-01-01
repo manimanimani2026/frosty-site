@@ -51,7 +51,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 .hcs{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.hc{background:#f5f5f7;border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}.hc img{height:74px;width:auto;max-width:100%;object-fit:contain;align-self:flex-start;margin-bottom:6px}.hc b{font-size:17px}.hc span{font-size:14px;line-height:1.4;color:#6e6e73}
 @media(max-width:860px){.hwt{grid-template-columns:minmax(0,1fr);padding:24px}.hcs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.hcs{grid-template-columns:minmax(0,1fr)}}
-</style>
+#betaMsg.ok{display:inline-flex;align-items:center;gap:14px;margin-top:28px!important;padding:18px 26px;border-radius:20px;background:#2c2c2e;border:1px solid #3a3a3c;text-align:left}#betaMsg.ok svg{width:36px;height:36px;flex:none;fill:#30d158;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#betaMsg.ok circle{stroke:none}#betaMsg.ok b{display:block;font-size:21px;color:#f5f5f7}#betaMsg.ok small{display:block;margin-top:2px;font-size:15px;font-weight:400;color:#a1a1a6}</style>
 <style>html{scroll-behavior:smooth}img,video{max-width:100%}</style>
 <style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2{--pw:clamp(170px,calc((100svh - 440px) / 2.2),290px)}@media(max-height:820px) and (min-width:601px){#hero{padding-top:36px!important}#hero .hwrap{margin-top:30px!important}}.hero2 .hp{width:var(--pw)}.hero2 .hb{width:calc(var(--pw) * .85);flex:none;margin-bottom:calc(var(--pw) * .083)}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:148px}.hero2 .hb{width:124px;margin-bottom:9px}#hero{padding-top:14px!important}#hero .hwrap{margin-top:18px!important}.hpill{margin-top:14px!important}}</style>
 </head>
@@ -113,7 +113,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 <button type="submit" style="font-size: 17px; padding: 13px 26px; border-radius: 980px; border: 0; background: #0071e3; color: #fff; cursor: pointer">Join the beta</button>
 </form>
 <p id="betaMsg" role="status" style="margin: 14px 0 0; min-height: 1.4em; font-size: 17px; font-weight: 600"></p>
-<p style="margin: 4px 0 0; font-size: 13px; color: #86868b">We'll only email you about the beta.</p>
+<p id="betaNote" style="margin: 4px 0 0; font-size: 13px; color: #86868b">We'll only email you about the beta.</p>
 <p style="margin: 24px 0 0; font-size: 28px; font-weight: 600; color: #f5f5f7">$49 <span style="font-size: 17px; font-weight: 400; color: #a1a1a6">beta price, USD</span></p>
 <p style="margin: 10px 0 0; font-size: 12px; color: #86868b">Beta hardware and software may change. Release price may differ.</p>
 </section>
@@ -129,7 +129,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 f.addEventListener('submit',async e=>{e.preventDefault();if(!i.checkValidity()){i.reportValidity();return}b.disabled=true;b.textContent='Sending…';
 const d=new URLSearchParams({'entry.747390505':i.value.trim()});
 try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSfgt5kEr-DzWubfu2Osx7JgZU6RguRbwv-6uSHJc6VAKDyNhg/formResponse',{method:'POST',mode:'no-cors',body:d});
-f.style.display='none';m.textContent="Thanks, you're on the list.";m.style.color='#f5f5f7'}
+f.style.display='none';document.getElementById('betaNote').hidden=true;m.className='ok';m.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg><span><b>You\'re on the list.</b><small>We\'ll email you when beta units are ready.</small></span>'}
 catch(_){b.disabled=false;b.textContent='Join the beta';m.textContent="That didn't go through. Check your connection and try again.";m.style.color='#ff9f80'}});}
 </script>
 <script>
