@@ -26,7 +26,7 @@ a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
 sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opacity:.8}
 .ip .sb{height:auto!important;aspect-ratio:393/52;font-size:4.6cqw;padding:0 8%}.ip .isl{width:31cqw!important;height:9cqw!important}</style>
 <style>html{scroll-behavior:smooth}img,video{max-width:100%}</style>
-<style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2 .hp{width:290px}.hero2 .hb{width:205px;flex:none;margin-bottom:24px}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:190px}.hero2 .hb{width:132px;margin-bottom:12px}}</style>
+<style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2{--pw:clamp(170px,calc((100svh - 440px) / 2.2),290px)}@media(max-height:820px) and (min-width:601px){#hero{padding-top:36px!important}#hero .hwrap{margin-top:30px!important}}.hero2 .hp{width:var(--pw)}.hero2 .hb{width:calc(var(--pw) * .707);flex:none;margin-bottom:calc(var(--pw) * .083)}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:190px}.hero2 .hb{width:132px;margin-bottom:12px}}</style>
 </head>
 <body>
 <div style="font-family: -apple-system, 'SF Pro Display', Inter, system-ui, sans-serif; color: #1d1d1f; -webkit-font-smoothing: antialiased">
@@ -36,7 +36,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 <a href="#a-hw" style="color: #424245">Hardware</a><a href="#a-app" style="color: #424245">App</a><a href="#a-sensors" style="color: #424245">Sensors</a><a href="#a-setup" style="color: #424245">Setup</a><a href="#a-beta" style="color: #424245">Beta</a>
 </nav>
 
-<section style="text-align: center; padding: 72px 20px 40px; background: #fbfbfd">
+<section id="hero" style="text-align: center; padding: 72px 20px 40px; background: #fbfbfd">
 <h1 style="margin: 0; font-size: clamp(48px, 7vw, 80px); line-height: 1.05; font-weight: 700; letter-spacing: -0.015em">Frosty<span style="display: inline-block; vertical-align: 0.9em; margin-left: 12px; border: 1px solid #ffc9ad; background: #fff4ee; color: #c2410c; border-radius: 980px; padding: 4px 12px; font-size: 15px; line-height: 1.2; font-weight: 600; letter-spacing: 0">Beta</span></h1>
 <p style="margin: 10px 0 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.2; font-weight: 500">Your mini-split. Finally smart.</p>
 
@@ -44,7 +44,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 <a href="#a-beta" style="background: #0071e3; color: #fff; border-radius: 980px; padding: 12px 22px; font-size: 17px">Join the beta</a>
 <a href="#a-setup" style="border: 1px solid #0071e3; border-radius: 980px; padding: 11px 22px; font-size: 17px">Watch setup</a>
 </div>
-<div style="display: flex; align-items: flex-end; justify-content: center; gap: 24px; flex-wrap: wrap; max-width: 1100px; margin: 56px auto 0">
+<div class="hwrap" style="display: flex; align-items: flex-end; justify-content: center; gap: 24px; flex-wrap: wrap; max-width: 1100px; margin: 56px auto 0">
 
 <div class="hero2"><div class="ip hp"><div class="scr"><div class="sb" style="height: 40px"><span>9:41</span><i class="isl" style="width: 93px; height: 27px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-controls.webp" alt="Frosty app, Controls: the dial at 21 degrees, heating"></div></div><img class="hb" src="assets/board-hero.webp" alt="The Frosty board with its white module, about actual size next to the phone"></div>
 </div>
