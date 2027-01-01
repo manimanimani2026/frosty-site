@@ -17,31 +17,29 @@
 body{margin:0;background:#fff}
 a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
 .ip{flex:none;box-sizing:border-box;padding:0;border:7px solid #1d1d1f;border-radius:15.5% / 7.2%;background:#1d1d1f;box-shadow:0 0 0 1.5px #3a3a3c inset,0 24px 50px rgba(0,0,0,.16)}
-.ip .scr{position:relative;overflow:hidden;border-radius:12.8% / 5.9%;background:#f4f5f7}
+.ip .scr{container-type:inline-size;position:relative;overflow:hidden;border-radius:12.8% / 5.9%;background:#f4f5f7}
 .ip .scr::after{content:'';position:absolute;left:50%;bottom:1.1%;width:36%;height:.6%;min-height:4px;transform:translateX(-50%);border-radius:9px;background:#1d1d1f}
-.ip .sb{position:absolute;z-index:1;top:0;left:0;right:0;background:linear-gradient(#f4f5f7 75%,rgba(244,245,247,0));display:flex;align-items:center;justify-content:space-between;padding:0 9%;font:600 13px -apple-system,Inter,sans-serif;color:#1d1d1f;position:relative}
+.ip .sb{position:absolute;z-index:1;top:0;left:0;right:0;background:linear-gradient(#f4f5f7 75%,rgba(244,245,247,0));display:flex;align-items:center;justify-content:space-between;padding:0 9%;font:600 13px -apple-system,Inter,sans-serif;color:#1d1d1f}
 .ip .isl{position:absolute;left:50%;top:22%;transform:translateX(-50%);border-radius:999px;background:#000}
 .ip .bt{width:22px;height:11px;border:1.5px solid #1d1d1f;border-radius:3px;padding:1px;box-sizing:border-box;opacity:.85}.ip .bt b{display:block;height:100%;width:80%;background:#1d1d1f;border-radius:1px}
 .ip img{display:block;width:100%;height:auto}
 sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opacity:.8}
-</style>
+.ip .sb{height:auto!important;aspect-ratio:393/52;font-size:4.6cqw;padding:0 8%}.ip .isl{width:31cqw!important;height:9cqw!important}</style>
 <style>html{scroll-behavior:smooth}img,video{max-width:100%}</style>
 <style>.hero2{display:flex;align-items:flex-end;justify-content:center;gap:40px}.hero2 .hp{width:290px}.hero2 .hb{width:205px;flex:none;margin-bottom:24px}@media(max-width:600px){.hero2{gap:12px}.hero2 .hp{width:190px}.hero2 .hb{width:132px;margin-bottom:12px}}</style>
 </head>
 <body>
 <div style="font-family: -apple-system, 'SF Pro Display', Inter, system-ui, sans-serif; color: #1d1d1f; -webkit-font-smoothing: antialiased">
 
-<div style="background: #1d1d1f; color: #f5f5f7; text-align: center; font-size: 13px; padding: 10px 16px">Works with MRCOOL<sup class="tm">™</sup> DIY 5th gen. LG<sup class="tm">™</sup> coming soon. Frosty is in beta. Features and specs may change before release. <a href="#a-beta" style="color: #2997ff">Join the beta ›</a></div>
 <nav aria-label="Main" style="display: flex; justify-content: center; align-items: center; gap: 32px; flex-wrap: wrap; padding: 13px 20px; font-size: 12px; background: rgba(251,251,253,.92); border-bottom: 1px solid #e8e8ed">
 <span style="font-weight: 600">Frosty <span style="margin-left: 4px; border: 1px solid #ff7a3d; color: #c2410c; border-radius: 6px; padding: 1px 6px; font-size: 11px">Beta</span></span>
 <a href="#a-hw" style="color: #424245">Hardware</a><a href="#a-app" style="color: #424245">App</a><a href="#a-sensors" style="color: #424245">Sensors</a><a href="#a-setup" style="color: #424245">Setup</a><a href="#a-beta" style="color: #424245">Beta</a>
 </nav>
 
 <section style="text-align: center; padding: 72px 20px 40px; background: #fbfbfd">
-<p style="margin: 0; display: inline-block; border: 1px solid #ffc9ad; background: #fff4ee; color: #c2410c; border-radius: 980px; padding: 5px 14px; font-size: 14px; font-weight: 600">Public beta</p>
-<h1 style="margin: 14px 0 0; font-size: clamp(48px, 7vw, 80px); line-height: 1.05; font-weight: 700; letter-spacing: -0.015em">Frosty</h1>
+<h1 style="margin: 0; font-size: clamp(48px, 7vw, 80px); line-height: 1.05; font-weight: 700; letter-spacing: -0.015em">Frosty<span style="display: inline-block; vertical-align: 0.9em; margin-left: 12px; border: 1px solid #ffc9ad; background: #fff4ee; color: #c2410c; border-radius: 980px; padding: 4px 12px; font-size: 15px; line-height: 1.2; font-weight: 600; letter-spacing: 0">Beta</span></h1>
 <p style="margin: 10px 0 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.2; font-weight: 500">Your mini-split. Finally smart.</p>
-<div style="margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><span style="border: 1px solid #0071e3; color: #0066cc; border-radius: 980px; padding: 10px 20px; font-size: 16px; font-weight: 600">Works with MRCOOL<sup class="tm">™</sup> DIY 5th gen</span><span style="border: 1px dashed #d2d2d7; color: #6e6e73; border-radius: 980px; padding: 10px 20px; font-size: 16px">LG<sup class="tm">™</sup>: coming soon</span></div>
+
 <div style="display: flex; gap: 16px; justify-content: center; margin-top: 22px; flex-wrap: wrap">
 <a href="#a-beta" style="background: #0071e3; color: #fff; border-radius: 980px; padding: 12px 22px; font-size: 17px">Join the beta</a>
 <a href="#a-setup" style="border: 1px solid #0071e3; border-radius: 980px; padding: 11px 22px; font-size: 17px">Watch setup</a>
@@ -50,6 +48,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 
 <div class="hero2"><div class="ip hp"><div class="scr"><div class="sb" style="height: 40px"><span>9:41</span><i class="isl" style="width: 93px; height: 27px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-controls.webp" alt="Frosty app, Controls: the dial at 21 degrees, heating"></div></div><img class="hb" src="assets/board-hero.webp" alt="The Frosty board with its white module, about actual size next to the phone"></div>
 </div>
+<div style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><span style="border: 1px solid #0071e3; color: #0066cc; border-radius: 980px; padding: 7px 16px; font-size: 14px; font-weight: 600">Works with MRCOOL<sup class="tm">™</sup> DIY 5th gen</span><span style="border: 1px dashed #d2d2d7; color: #6e6e73; border-radius: 980px; padding: 7px 16px; font-size: 14px">LG<sup class="tm">™</sup>: coming soon</span></div>
 </section>
 
 <section style="text-align: center; padding: 110px 20px; background: #1d1d1f; color: #f5f5f7">
@@ -98,7 +97,7 @@ sup.tm{font-size:.5em;vertical-align:super;margin-left:1px;font-weight:500;opaci
 <figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-controls.webp" alt="Controls tab"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Controls.</b> The dial, modes, fan and louvres.</figcaption></figure>
 <figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-comfort.webp" alt="Comfort tab"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Comfort.</b> Holds near the setpoint, quietly.</figcaption></figure>
 <figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-schedule.webp" alt="Schedule tab"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Schedule.</b> Warm when you wake, by weekday.</figcaption></figure>
-<figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-metrics.webp" alt="Metrics tab, Your room"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Your room.</b> Learns how your room holds heat.</figcaption></figure>
+<figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-learning.webp" alt="Learning tab: heat loss 281 W per degree, thermal mass 8.2 kWh per degree, and when the 4 am test ran"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Learning.</b> Learns how your room holds heat.</figcaption></figure>
 <figure style="margin: 0; scroll-snap-align: center"><div class="ip" style="width: 250px"><div class="scr"><div class="sb" style="height: 34px"><span>9:41</span><i class="isl" style="width: 80px; height: 24px"></i><span class="bt"><b></b></span></div><img loading="lazy" decoding="async" src="assets/app-settings.webp" alt="Settings tab"></div></div><figcaption style="margin-top: 16px; width: 250px; font-size: 15px; line-height: 1.45; color: #424245"><b style="color: #1d1d1f">Settings.</b> Your heat pump, units, Wi-Fi<sup class="tm">®</sup>, Home apps.</figcaption></figure>
 </div>
 <p style="margin: 0; font-size: 12px; color: #6e6e73">Real screens from the beta. Swipe for more.</p>
